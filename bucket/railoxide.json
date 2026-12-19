@@ -1,14 +1,14 @@
 {
-  "version": "0.3.0-rc.3",
+  "version": "0.3.0-rc.4",
   "description": "Desktop wallet for RAILGUN private transactions",
   "homepage": "https://github.com/triamazikamno/railoxide",
   "license": "MIT",
   "notes": "RailOxide's Windows binaries are not code-signed. Installing through this bucket means trusting our published binaries and release process. Scoop verifies the download checksum; it does not certify the app's safety.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/triamazikamno/railoxide/releases/download/v0.3.0-rc.3/RailOxide-v0.3.0-rc.3-windows-x64.zip",
-      "hash": "74e250108f00a29671b868eeb7039d1c61acfffca3022d4d59aeb38ef3d94e29",
-      "extract_dir": "RailOxide-v0.3.0-rc.3-windows-x64"
+      "url": "https://github.com/triamazikamno/railoxide/releases/download/v0.3.0-rc.4/RailOxide-v0.3.0-rc.4-windows-x64.zip",
+      "hash": "db8e54097c97fa60b6f1549a042b6616afd709df5326df699d55d570dab57f0c",
+      "extract_dir": "RailOxide-v0.3.0-rc.4-windows-x64"
     }
   },
   "shortcuts": [
